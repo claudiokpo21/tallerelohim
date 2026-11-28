@@ -187,7 +187,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex flex-col gap-gutter-lg">
           <div class="flex flex-col gap-gutter-sm max-w-3xl">
             <span class="inline-flex self-start items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-mono text-label-sm" data-design-text-token="label-sm">
-              4 Etapas · 204 hs de formación
+              4 Etapas + 4 cursos complementarios
             </span>
             <h1 class="font-headline text-display-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
               Catálogo de Cursos y Módulos
@@ -202,7 +202,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
               <div role="tablist" aria-label="Filtrar cursos por modalidad" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant">
                 <button role="tab" id="tab-todos" aria-selected="true" tabindex="0" onclick="filterCatalog(&#39;todos&#39;, this)" class="catalog-tab px-gutter-md py-gutter-sm rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
-                  <span data-design-text-token="label-lg">Todos (4)</span>
+                  <span data-design-text-token="label-lg">Todos (8)</span>
                 </button>
                 <button role="tab" id="tab-presencial" aria-selected="false" tabindex="-1" onclick="filterCatalog(&#39;presencial&#39;, this)" class="catalog-tab px-gutter-md py-gutter-sm rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change ease-state-change">
                   <span data-design-text-token="label-lg">Presencial</span>
@@ -442,6 +442,210 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Práctica sobre motos 600cc+</span>
               </div>
               <button type="button" onclick="enrollCourse(&#39;Suspensiones, ABS y Alta Cilindrada&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Curso complementario c5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="presencial online" data-search="scooter cvt variador rodillos correa embrague centrifugo automatica" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <div class="w-full h-52 rounded bg-dark-surface-container border border-dark-outline-variant flex flex-col items-center justify-center gap-gutter-sm" aria-hidden="true">
+              <span class="material-symbols-outlined text-dark-primary" style="font-size:64px">two_wheeler</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant">Curso complementario</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-high text-dark-on-surface font-mono text-label-sm">
+                <span data-design-text-token="label-sm">Presencial + Online</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">24 hs · 4 módulos · Inicial</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Scooters y Transmisión CVT</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Transmisión automática por variador: diagnóstico de tirones y pérdida de velocidad, cambio de correa y rodillos, embrague centrífugo y caja reductora.</p>
+            </header>
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="false" onclick="toggleModules('modules-c5', this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="modules-c5" class="hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Variador, rodillos y polea conducida</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Correa, embrague centrífugo y campana</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Caja reductora y lubricación de transmisión</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Service completo de scooter 110–150cc</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$38.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Práctica sobre scooters reales</span>
+              </div>
+              <button type="button" onclick="enrollCourse('Scooters y Transmisión CVT')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Curso complementario c6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="presencial" data-search="service mantenimiento 110 150 wave smash kit arrastre cadena frenos neumaticos aceite" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <div class="w-full h-52 rounded bg-dark-surface-container border border-dark-outline-variant flex flex-col items-center justify-center gap-gutter-sm" aria-hidden="true">
+              <span class="material-symbols-outlined text-dark-primary" style="font-size:64px">build</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant">Curso complementario</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-high text-dark-on-surface font-mono text-label-sm">
+                <span data-design-text-token="label-sm">Presencial en taller</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">24 hs · 4 módulos · Inicial</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Service Rápido de Motos 110–150cc</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">El trabajo que más entra al taller: service completo de las motos más vendidas del país, con fichas de mantenimiento y tiempos de mano de obra.</p>
+            </header>
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="false" onclick="toggleModules('modules-c6', this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="modules-c6" class="hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Recepción, ficha técnica y plan de mantenimiento</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Aceite, filtros, bujía y regulación de ralentí</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Kit de arrastre: cadena, corona y piñón</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Frenos a tambor y disco, ruedas y neumáticos</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 hs</span>
+                </li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$36.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Ideal para salir a trabajar rápido</span>
+              </div>
+              <button type="button" onclick="enrollCourse('Service Rápido de Motos 110–150cc')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Curso complementario c7 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="online" data-search="moto electrica bateria litio bms motor hub bldc controlador cargador" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <div class="w-full h-52 rounded bg-dark-surface-container border border-dark-outline-variant flex flex-col items-center justify-center gap-gutter-sm" aria-hidden="true">
+              <span class="material-symbols-outlined text-dark-primary" style="font-size:64px">electric_bolt</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant">Curso complementario</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-high text-dark-on-surface font-mono text-label-sm">
+                <span data-design-text-token="label-sm">100% Online · Grabadas</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">12 clases HD · 4 módulos · Intermedio</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Motos Eléctricas y Seguridad en Alta Tensión</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Fundamentos para atender motos y scooters eléctricos: baterías de litio, BMS, motores en rueda, controladores y protocolos de seguridad en el banco.</p>
+            </header>
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="false" onclick="toggleModules('modules-c7', this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="modules-c7" class="hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Baterías de litio, celdas y BMS</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">3 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Motor en rueda (hub) BLDC y sensores Hall</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">3 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Controlador, cargador y diagnóstico de fallas</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">3 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Seguridad eléctrica y protocolo de taller</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">3 clases</span>
+                </li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$32.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Acceso ilimitado en el portal</span>
+              </div>
+              <button type="button" onclick="enrollCourse('Motos Eléctricas y Seguridad en Alta Tensión')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Curso complementario c8 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="online" data-search="gestion taller presupuesto cliente stock repuestos seguridad higiene emprender" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <div class="w-full h-52 rounded bg-dark-surface-container border border-dark-outline-variant flex flex-col items-center justify-center gap-gutter-sm" aria-hidden="true">
+              <span class="material-symbols-outlined text-dark-primary" style="font-size:64px">storefront</span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant">Curso complementario</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-high text-dark-on-surface font-mono text-label-sm">
+                <span data-design-text-token="label-sm">100% Online · Grabadas</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">8 clases HD · 4 módulos · Todos los niveles</span>
+            </div>
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Gestión de Taller y Atención al Cliente</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">Lo que no se aprende con la llave en la mano: recepción de la moto, presupuestos claros, control de repuestos, seguridad e higiene y garantía del trabajo.</p>
+            </header>
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="false" onclick="toggleModules('modules-c8', this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="modules-c8" class="hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Recepción de la moto y orden de trabajo</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Presupuestos y tiempos de mano de obra</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Repuestos, stock y proveedores</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Seguridad, higiene y residuos del taller</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">2 clases</span>
+                </li>
+              </ul>
+            </div>
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$20.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Complementa el taller Armado de Taller Propio</span>
+              </div>
+              <button type="button" onclick="enrollCourse('Gestión de Taller y Atención al Cliente')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
                 <span data-design-text-token="label-lg">Inscribirme</span>
               </button>
             </footer>
