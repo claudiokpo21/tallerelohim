@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="es" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Cursos y Módulos — Taller Elohim</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#336B00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#69BE28',
+        'light-on-primary-container': '#204700',
+        'light-secondary': '#426826',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BFED9B',
+        'light-on-secondary-container': '#466D29',
+        'light-tertiary': '#263238',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#37474F',
+        'light-on-tertiary-container': '#ECEFF1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FCEA',
+        'light-on-background': '#181D13',
+        'light-surface': '#F6FCEA',
+        'light-surface-dim': '#D6DCCC',
+        'light-surface-bright': '#F6FCEA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F6E5',
+        'light-surface-container': '#EAF0DF',
+        'light-surface-container-high': '#E5EADA',
+        'light-surface-container-highest': '#DFE5D4',
+        'light-on-surface': '#181D13',
+        'light-surface-variant': '#DCE6CE',
+        'light-on-surface-variant': '#404A38',
+        'light-outline': '#707A66',
+        'light-outline-variant': '#C0CAB3',
+        'light-inverse-surface': '#2D3227',
+        'light-inverse-on-surface': '#EDF3E2',
+        'light-inverse-primary': '#85DC45',
+        'dark-primary': '#85DC45',
+        'dark-on-primary': '#173800',
+        'dark-primary-container': '#69BE28',
+        'dark-on-primary-container': '#173800',
+        'dark-secondary': '#A7D484',
+        'dark-on-secondary': '#173800',
+        'dark-secondary-container': '#2B500F',
+        'dark-on-secondary-container': '#C2F09D',
+        'dark-tertiary': '#B0BEC5',
+        'dark-on-tertiary': '#102027',
+        'dark-tertiary-container': '#263238',
+        'dark-on-tertiary-container': '#ECEFF1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#10150B',
+        'dark-on-background': '#DFE5D4',
+        'dark-surface': '#10150B',
+        'dark-surface-dim': '#10150B',
+        'dark-surface-bright': '#353B2F',
+        'dark-surface-container-lowest': '#0B1007',
+        'dark-surface-container-low': '#181D13',
+        'dark-surface-container': '#1C2117',
+        'dark-surface-container-high': '#262C21',
+        'dark-surface-container-highest': '#31372B',
+        'dark-on-surface': '#DFE5D4',
+        'dark-surface-variant': '#404A38',
+        'dark-on-surface-variant': '#C0CAB3',
+        'dark-outline': '#8A947F',
+        'dark-outline-variant': '#404A38',
+        'dark-inverse-surface': '#DFE5D4',
+        'dark-inverse-on-surface': '#2D3227',
+        'dark-inverse-primary': '#336B00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Schibsted Grotesk"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Schibsted Grotesk"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700;800&amp;family=Commissioner:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Paddock Top Bar (Shell parity) -->
+    <header class="sticky top-0 z-40 bg-dark-surface border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <a href="/" class="flex items-center gap-gutter-sm text-dark-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded shrink-0">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-primary text-dark-on-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">speed</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-dark-on-surface leading-none" data-design-text-token="title-md">Elohim</span>
+            <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Paddock · Roña Castro</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación Paddock" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="/#ruta" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Ruta de Carrera</a>
+          <a href="#catalogo" aria-current="page" class="font-label text-label-lg text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Catálogo</a>
+          <a href="/#pitstop" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Talleres</a>
+          <a href="/#inscripcion" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Inscripción</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="openPortalNotice()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md lg:px-gutter-lg py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container-lowest text-dark-on-surface font-label text-label-lg hover:border-dark-primary hover:text-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Portal alumnos</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="catalogo" class="flex-1">
+
+      <!-- Page Header & Filter Controls -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl pt-gutter-xl pb-gutter-lg border-b border-dark-outline-variant">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-3xl">
+            <span class="inline-flex self-start items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-primary text-dark-on-primary font-mono text-label-sm" data-design-text-token="label-sm">
+              4 Etapas · 204 hs de formación
+            </span>
+            <h1 class="font-headline text-display-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              Catálogo de Cursos y Módulos
+            </h1>
+            <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Cada etapa de la Ruta de Carrera Paddock en Taller Elohim con el Profesor Roña Castro. Filtrá por modalidad y desplegá el temario completo.
+            </p>
+          </div>
+
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+              <div role="tablist" aria-label="Filtrar cursos por modalidad" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded bg-dark-surface-container border border-dark-outline-variant">
+                <button role="tab" id="tab-todos" aria-selected="true" tabindex="0" onclick="filterCatalog(&#39;todos&#39;, this)" class="catalog-tab px-gutter-md py-gutter-sm rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Todos (4)</span>
+                </button>
+                <button role="tab" id="tab-presencial" aria-selected="false" tabindex="-1" onclick="filterCatalog(&#39;presencial&#39;, this)" class="catalog-tab px-gutter-md py-gutter-sm rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Presencial</span>
+                </button>
+                <button role="tab" id="tab-online" aria-selected="false" tabindex="-1" onclick="filterCatalog(&#39;online&#39;, this)" class="catalog-tab px-gutter-md py-gutter-sm rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Online / Grabadas</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Search Input -->
+            <div class="w-full lg:w-80">
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col w-full">
+                <span class="sr-only">Buscar curso o módulo</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-title-md text-dark-outline absolute left-gutter-md pointer-events-none" aria-hidden="true">search</span>
+                  <input id="catalog-search" type="search" oninput="searchCatalog(this.value)" placeholder="Buscar ej. inyección, válvulas..." class="w-full pl-10 pr-gutter-md py-gutter-sm rounded bg-dark-surface-container-lowest border border-dark-outline-variant text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary transition-colors duration-state-change ease-state-change">
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Courses & Modules Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl">
+        <div id="catalog-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-start">
+
+          <!-- Course 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="presencial online" data-search="mecanica general 2t 4t motor cilindro embrague carburacion valvulas" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVxyO9U0_smU0WCKeNN7iQQm2yo_9PlxPrlitFblxqcXNBoUTWzm5sa13PyAxO8bFbiNSLrZQ-re6VJdEBy_LZ1Q419pie5ZMUEbA7I121A2gPf6LegyJIIa_ExkjJAftoG0kg1McXzhcQQthjpE0R2kNkTvCfhsLQdQjMFln9xlgqlW1ARr1VCp7RTEAYLm_ZwXtNnvgZ2oBLtlqEpq8QgM_4RFKKs4p2_o5nuaqnSjwOQeUaig" alt="Tapa de cilindro de moto 4 tiempos desarmada sobre banco de trabajo" class="w-full h-52 object-cover rounded">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-tertiary-container text-dark-on-tertiary-container font-mono text-label-sm">
+                <span data-design-text-token="label-sm">Presencial + Online</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">96 hs · 4 módulos · Inicial</span>
+            </div>
+
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Mecánica General 2T y 4T</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Formación integral sobre motores monocilíndricos y bicilíndricos: desarme, mediciones, puesta a punto y carburación.
+              </p>
+            </header>
+
+            <!-- Expandable Modules -->
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="true" onclick="toggleModules(&#39;modules-c1&#39;, this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_less</span>
+              </button>
+              <ul id="modules-c1" class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Desarme de motor y metrología</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">24 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Tapa de cilindros, válvulas y distribución</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">24 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Embrague, caja de cambios y transmisión</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">24 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Carburación y puesta en marcha en banco</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">24 hs</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$85.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Certificado oficial incluido</span>
+              </div>
+              <button type="button" onclick="enrollCourse(&#39;Mecánica General 2T y 4T&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Course 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="presencial online" data-search="inyeccion electronica diagnostico obd sensores escaner efi" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_Tj778oKB1IoPae5WCPqP4I1YGemOMaNNsTyZC5WnJ6uigvyOy3JVczJPKqSvsLVUuk3OK-Yi1Iod6bnP9i_aFAj1XXFmlVqJNNuEuUIT3OgeYP5zqh3F13YmcGdKbZ2aRm_iX32S3Qf5TTt6vIBLqKNcrHlfmOBtL_A2hPeBzq-BzrrQF2nAVl1Cdjc7KiM1EDa6ociWtwrzNi-FTw_D9l03Jj2Lb0lkWQX4o6ffmOIoLqOOa3A8rtc" alt="Sistema de inyección electrónica de moto conectado a escáner de diagnóstico OBD" class="w-full h-52 object-cover rounded">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-tertiary-container text-dark-on-tertiary-container font-mono text-label-sm">
+                <span data-design-text-token="label-sm">Presencial + Online</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">48 hs · 4 módulos · Intermedio</span>
+            </div>
+
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Inyección y Diagnóstico OBD</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Diagnóstico electrónico avanzado con escáner multimarca, osciloscopio y pruebas dinámicas sobre inyectores y sensores.
+              </p>
+            </header>
+
+            <!-- Expandable Modules -->
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="true" onclick="toggleModules(&#39;modules-c2&#39;, this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_less</span>
+              </button>
+              <ul id="modules-c2" class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Arquitectura EFI y sensores TPS / MAP</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Bomba de combustible, inyectores y sonda</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Escáner OBD, códigos DTC y osciloscopio</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Detección de fallas reales en banco</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12 hs</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$68.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Incluye manual de códigos</span>
+              </div>
+              <button type="button" onclick="enrollCourse(&#39;Inyección y Diagnóstico OBD&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Course 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="online" data-search="electricidad encendido estator cdi tci planos arranque" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtKoS3wQT70gBN0Ns4OdwMcb15MLFk-Jz_zPMy-mqRaeaLD8KcU68Osi_5iaUFEnkmsTH7eiHkQt3037YEGpf7IntrOQRPYnUjnGxTqKBcKGn2HGtQBxRX6I3g5e2eUtexEpIk9DcOeVnjfkOMiNc7iNsSk3rKShC5fbllKKafGJbFYr5FLb1xWwith3VLHVb3l9knJqBauC7bPw6mRXQQvCkwNSQvm6znQRCc2ge_xkSGPbLmYjehl1MI" alt="Estator de motocicleta, cableado y multímetro digital sobre banco de trabajo" class="w-full h-52 object-cover rounded">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-high text-dark-on-surface font-mono text-label-sm">
+                <span data-design-text-token="label-sm">100% Online · Grabadas</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">24 clases HD · 4 módulos</span>
+            </div>
+
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Electricidad y Encendido</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Dominá el multímetro, lectura de diagramas, circuitos de carga, encendido CDI/TCI y búsqueda de fugas o cortocircuitos.
+              </p>
+            </header>
+
+            <!-- Expandable Modules -->
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="false" onclick="toggleModules(&#39;modules-c3&#39;, this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="modules-c3" class="hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Uso de multímetro y planos eléctricos</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Estator, volante magnético y regulador</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Encendido CDI, TCI y burro de arranque</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 clases</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Diagnóstico de cortocircuitos y luces</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">6 clases</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$42.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Acceso ilimitado en el portal</span>
+              </div>
+              <button type="button" onclick="enrollCourse(&#39;Electricidad y Encendido&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Course 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-modality="presencial" data-search="suspensiones frenos abs alta cilindrada barrales sincronizacion" class="catalog-card flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvMJuKMXTt7TftDZCuVXARgCzO2r9RU97m18jDCNWNRNYbDSwlff-A6B_FAoFlp_ii5D6Yizy3fUdbPWwTG9vqmuKvKyhIx1IUY74Mad-3tE1bNV7zyWrFBl-EwsjAWFmqoRVXg5X70Q70ozUN8SFOICRKW4r3_jtK7i30eSBHJXaZZXfiWKYIRi01Bx3iOrSaz78RzwNmvM6ywsobRZ2F5dtWHF1ZPGknpovAUF39V6fGV3srFpsFh4DH" alt="Suspensión delantera invertida y caliper de freno ABS de moto deportiva en taller" class="w-full h-52 object-cover rounded">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-dark-surface-container-high text-dark-on-surface font-mono text-label-sm">
+                <span data-design-text-token="label-sm">Presencial en taller</span>
+              </span>
+              <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">36 hs · 4 módulos · Avanzado</span>
+            </div>
+
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Suspensiones, ABS y Alta Cilindrada</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Mantenimiento de barrales invertidos, regulación de geometría, purgado de sistemas ABS y sincronización multicilíndrica.
+              </p>
+            </header>
+
+            <!-- Expandable Modules -->
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+              <button type="button" aria-expanded="false" onclick="toggleModules(&#39;modules-c4&#39;, this)" class="w-full flex items-center justify-between text-left font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">Programa de módulos (4)</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="modules-c4" class="hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M1 · Barrales invertidos, retenes y viscosidad</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">9 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M2 · Monoshock, bieletas y puesta a punto</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">9 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M3 · Frenos radiales y purgado de módulo ABS</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">9 hs</span>
+                </li>
+                <li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-dark-surface-container-low">
+                  <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm">M4 · Vacuómetro y sincronización 4 cilindros</span>
+                  <span class="font-mono text-label-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">9 hs</span>
+                </li>
+              </ul>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-mono text-mono-md text-dark-on-surface tabular-nums" data-design-text-token="mono-md">$74.000</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Práctica sobre motos 600cc+</span>
+              </div>
+              <button type="button" onclick="enrollCourse(&#39;Suspensiones, ABS y Alta Cilindrada&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-lg">Inscribirme</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+
+        <div id="catalog-empty" class="hidden p-gutter-xl rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-lg text-dark-on-surface-variant" aria-hidden="true">search_off</span>
+          <p class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">No encontramos cursos con ese filtro</p>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Probá limpiando el buscador o seleccionando todas las modalidades.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Paddock Shell parity) -->
+    <footer class="bg-dark-surface-container-low border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-primary text-dark-on-primary shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">speed</span>
+          </span>
+          <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Taller Elohim</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="/#ruta" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary" data-design-text-token="body-sm">Ruta de Carrera</a>
+          <a href="#catalogo" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary" data-design-text-token="body-sm">Catálogo</a>
+          <a href="/#pitstop" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary" data-design-text-token="body-sm">Talleres</a>
+          <button type="button" onclick="openPortalNotice()" class="font-body text-body-sm text-dark-primary hover:underline" data-design-text-token="body-sm">Acceso Portal de Alumnos</button>
+        </div>
+
+        <span class="font-mono text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">© 2026 Taller Elohim · Prof. Roña Castro</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast-banner" role="status" class="hidden fixed bottom-gutter-lg right-gutter-lg z-50 max-w-sm p-gutter-md rounded-md bg-dark-inverse-surface text-dark-inverse-on-surface border border-dark-outline flex items-center justify-between gap-gutter-md">
+    <span id="toast-text" class="font-body text-body-sm" data-design-text-token="body-sm"></span>
+    <button type="button" onclick="closeToast()" aria-label="Cerrar aviso" class="text-dark-inverse-on-surface hover:opacity-80">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+    </button>
+  </div>
+
+  <script>
+    var activeModality = 'todos';
+    var activeQuery = '';
+
+    function applyFilters() {
+      var cards = document.querySelectorAll('.catalog-card');
+      var visibleCount = 0;
+      cards.forEach(function(card) {
+        var mod = card.getAttribute('data-modality') || '';
+        var searchable = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+        var matchesMod = activeModality === 'todos' || mod.indexOf(activeModality) !== -1;
+        var matchesQuery = !activeQuery || searchable.indexOf(activeQuery) !== -1;
+        if (matchesMod && matchesQuery) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      var empty = document.getElementById('catalog-empty');
+      if (visibleCount === 0) {
+        empty.classList.remove('hidden');
+      } else {
+        empty.classList.add('hidden');
+      }
+    }
+
+    function filterCatalog(modality, clickedTab) {
+      activeModality = modality;
+      var tabs = document.querySelectorAll('.catalog-tab');
+      tabs.forEach(function(tab) {
+        tab.setAttribute('aria-selected', 'false');
+        tab.setAttribute('tabindex', '-1');
+        tab.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+        tab.classList.add('text-dark-on-surface-variant', 'hover:text-dark-on-surface', 'hover:bg-dark-surface-container-high');
+      });
+      clickedTab.setAttribute('aria-selected', 'true');
+      clickedTab.setAttribute('tabindex', '0');
+      clickedTab.classList.add('bg-dark-primary', 'text-dark-on-primary');
+      clickedTab.classList.remove('text-dark-on-surface-variant', 'hover:text-dark-on-surface', 'hover:bg-dark-surface-container-high');
+      applyFilters();
+    }
+
+    function searchCatalog(value) {
+      activeQuery = (value || '').trim().toLowerCase();
+      applyFilters();
+    }
+
+    function toggleModules(listId, btn) {
+      var list = document.getElementById(listId);
+      var icon = btn.querySelector('.material-symbols-outlined');
+      var isHidden = list.classList.contains('hidden');
+      if (isHidden) {
+        list.classList.remove('hidden');
+        list.classList.add('flex');
+        btn.setAttribute('aria-expanded', 'true');
+        if (icon) icon.textContent = 'expand_less';
+      } else {
+        list.classList.add('hidden');
+        list.classList.remove('flex');
+        btn.setAttribute('aria-expanded', 'false');
+        if (icon) icon.textContent = 'expand_more';
+      }
+    }
+
+    function enrollCourse(courseName) {
+      showToast('Inscripción iniciada para "' + courseName + '". Te enviamos el temario completo por WhatsApp.');
+    }
+
+    function openPortalNotice() {
+      showToast('El acceso al Portal de Alumnos requiere usuario de alumno inscripto.');
+    }
+
+    function showToast(message) {
+      var banner = document.getElementById('toast-banner');
+      var text = document.getElementById('toast-text');
+      text.textContent = message;
+      banner.classList.remove('hidden');
+      setTimeout(function() {
+        banner.classList.add('hidden');
+      }, 4500);
+    }
+
+    function closeToast() {
+      document.getElementById('toast-banner').classList.add('hidden');
+    }
+  </script>
+
+
+</body></html>
